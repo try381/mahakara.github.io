@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<!-- @vite('resources/css/app.css') -->
+ <script src="https://cdn.tailwindcss.com"></script>
+
+<body class="scroll-smooth">
+
+  <!-- {{-- bg-[#bd1616] --}} -->
+      <div class="bg-blue-900 p-2 fixed top-0 left-0 w-full z-50">
+        <div class="flex justify-between items-center">
+          
+        <!-- Logo -->
+    <div id="home">
+      <h1 class="text-[30px] sm:text-[35px] md:text-[40px] pl-6 sm:pl-10 md:pl-20 font-extrabold text-blue-600">
+        MAHA<span class="text-black">KARA</span>
+      </h1>
+    </div>
+
+    <!-- Menu Button (hanya muncul di layar kecil) -->
+    <div id="menu" class="lg:hidden z-30">
+      <button id="menu" class="mr-5">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-8 h-8 text-white">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu Links -->
+    <div id="drop" class="hidden fixed z-20 bg-black text-white top-0 right-0 left-0 bottom-0 opacity-85 pt-16 
+                          lg:p-0 lg:mt-0 lg:flex lg:static lg:space-y-0 lg:gap-2 lg:pr-10 lg:bg-transparent lg:opacity-100 lg:pt-0">
+      <a href="#menu" class="ml-5 font-semibold hover:text-blue-500 duration-300">Home</a>
+      <br class="p-5">
+      <a href="#about" class="ml-5 font-semibold hover:text-blue-500 duration-300 scroll-m-16">About</a>
+      <br class="p-5">
+      <a href="#service" class="ml-5 font-semibold hover:text-blue-500 duration-300">Service</a>
+      <br class="p-5">
+      <a href="#experiences" class="ml-5 font-semibold hover:text-blue-500 duration-300">Experiences</a>
+      <br class="p-5">
+      <a href="#team" class="ml-5 font-semibold hover:text-blue-500 duration-300">Team</a>
+      <br class="p-5">
+      <a href="#clients" class="ml-5 font-semibold hover:text-blue-500 duration-300">Clients</a>
+      <br class="p-5">
+      <a href="#conntact" class="ml-5 font-semibold hover:text-blue-500 duration-300">Contact</a>
+    </div>
+    
+  </div>
+  </div>
+
+
+      <!-- Spacer to prevent content from being hidden -->
+
+
+    <!-- {{-- nav gambar --}} -->
+  <div class="box relative pt-16" id="caro">
+  <div class="w-full relative h-[500px] overflow-hidden" id="slides">
+    <!-- Slide 1 (aktif awal) -->
+    <div class="absolute inset-0" data-active>
+      <img src="data/g1.jpg" alt="" class="w-full h-[500px] object-cover">
+    </div>
+    <!-- Slide 2 -->
+    <div class="absolute inset-0 hidden">
+      <img src="data/g2.jpg" alt="" class="w-full h-[500px] object-cover">
+    </div>
+    <!-- Slide 3 -->
+    <div class="absolute inset-0 hidden">
+      <img src="data/g3.jpg" alt="" class="w-full h-[500px] object-cover">
+    </div>
+  </div>
+
+  <!-- Tombol kiri -->
+  <button id="prev" 
+    class="absolute left-0 top-1/2 -translate-y-1/2 z-10 flex items-center bg-slate-500 opacity-80 hover:opacity-100 transition ml-10 p-3 rounded-full">
+    ⬅
+  </button>
+
+  <!-- Tombol kanan -->
+  <button id="next" 
+    class="absolute right-0 top-1/2 -translate-y-1/2 z-10 flex items-center p-3 bg-slate-500 mr-10 opacity-80 hover:opacity-100 transition rounded-full">
+    ➡
+  </button>
+</div>
+
+
+    <!-- {{-- call to action --}} -->
+    <div class="box bg-black pt-7 pb-10">
+    <div class="box w-[80%] mx-auto bg-black pt-10 pb-10 flex lg:flex-row flex-col">
+      <div class="w-[80%] mx-auto">
+          <h1 class="text-white text-2xl font-bold text-center">Call To Action</h1>
+          <p class="text-white text-[15px] text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit itaque laboriosam impedit perspiciatis, corporis placeat ratione tempora voluptate ducimus sapiente!</p>
+      </div>
+      <div class="w-[80%] mx-auto text-center mt-5  relative items-center">
+        <a href="" class="py-[8px] px-[20px] rounded-lg bg-blue-900 text-slate-200 text-[15px] hover:bg-blue-600 duration-300 hover:shadow-inner hover:shadow-blue-900">Call To Action</a>
+      </div>
+    </div>
+    </div>
+
+
+    <!-- {{-- who we are --}} -->
+    <div id="about" class="box bg-gray-200 pt-16 pb-20 scroll-mt-16">
+      <h1 class="text-center text-4xl font-bold">WHO WE ARE</h1>
+      <hr class="absolute w-16 border-blue-600 border-[2px] mx-auto text-center mt-1 left-1/2 transform -translate-x-1/2 ">
+      <hr class=" w-36 border border-blue-800 mx-auto text-center mt-1 ">
+      <!-- {{--  --}} -->
+      <div class="w-[90%] mx-auto gap-5 grid md:grid-cols-2 lg:grid-cols-4 justify-center mt-16 bg-gray-200">
+
+        <div class="items-center hover:shadow-lg hover:shadow-slate-400 duration-300 p-5 rounded-[30px]">
+          <a href="" class="">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path d="M11.584 2.376a.75.75 0 0 1 .832 0l9 6a.75.75 0 1 1-.832 1.248L12 3.901 3.416 9.624a.75.75 0 0 1-.832-1.248l9-6Z" />
+              <path fill-rule="evenodd" d="M20.25 10.332v9.918H21a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1 0-1.5h.75v-9.918a.75.75 0 0 1 .634-.74A49.109 49.109 0 0 1 12 9c2.59 0 5.134.202 7.616.592a.75.75 0 0 1 .634.74Zm-7.5 2.418a.75.75 0 0 0-1.5 0v6.75a.75.75 0 0 0 1.5 0v-6.75Zm3-.75a.75.75 0 0 1 .75.75v6.75a.75.75 0 0 1-1.5 0v-6.75a.75.75 0 0 1 .75-.75ZM9 12.75a.75.75 0 0 0-1.5 0v6.75a.75.75 0 0 0 1.5 0v-6.75Z" clip-rule="evenodd" />
+              <path d="M12 7.875a1.125 1.125 0 1 0 0-2.25 1.125 1.125 0 0 0 0 2.25Z" />
+            </svg>
+            <h3 class="text-3xl font-bold">About</h3>
+            <p class="text-[15px] text-slate-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam error, rerum corrupti veritatis itaque ut deleniti tempora molestiae, ipsam accusamus, debitis maiores! Rerum odit non illum temporibus possimus commodi a facilis, in veniam laboriosam, delectus quisquam accusantium, tempora dolores dignissimos.</p>
+          </a>
+        </div>
+        <div class="items-center hover:shadow-lg hover:shadow-slate-400 duration-300 p-5 rounded-[30px]">
+          <a href="">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path fill-rule="evenodd" d="M11.622 1.602a.75.75 0 0 1 .756 0l2.25 1.313a.75.75 0 0 1-.756 1.295L12 3.118 10.128 4.21a.75.75 0 1 1-.756-1.295l2.25-1.313ZM5.898 5.81a.75.75 0 0 1-.27 1.025l-1.14.665 1.14.665a.75.75 0 1 1-.756 1.295L3.75 8.806v.944a.75.75 0 0 1-1.5 0V7.5a.75.75 0 0 1 .372-.648l2.25-1.312a.75.75 0 0 1 1.026.27Zm12.204 0a.75.75 0 0 1 1.026-.27l2.25 1.312a.75.75 0 0 1 .372.648v2.25a.75.75 0 0 1-1.5 0v-.944l-1.122.654a.75.75 0 1 1-.756-1.295l1.14-.665-1.14-.665a.75.75 0 0 1-.27-1.025Zm-9 5.25a.75.75 0 0 1 1.026-.27L12 11.882l1.872-1.092a.75.75 0 1 1 .756 1.295l-1.878 1.096V15a.75.75 0 0 1-1.5 0v-1.82l-1.878-1.095a.75.75 0 0 1-.27-1.025ZM3 13.5a.75.75 0 0 1 .75.75v1.82l1.878 1.095a.75.75 0 1 1-.756 1.295l-2.25-1.312a.75.75 0 0 1-.372-.648v-2.25A.75.75 0 0 1 3 13.5Zm18 0a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-.372.648l-2.25 1.312a.75.75 0 1 1-.756-1.295l1.878-1.096V14.25a.75.75 0 0 1 .75-.75Zm-9 5.25a.75.75 0 0 1 .75.75v.944l1.122-.654a.75.75 0 1 1 .756 1.295l-2.25 1.313a.75.75 0 0 1-.756 0l-2.25-1.313a.75.75 0 1 1 .756-1.295l1.122.654V19.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <h3 class="text-3xl font-bold">Works</h3>
+          <p class="text-[15px] text-slate-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam explicabo praesentium impedit sit ipsam cupiditate beatae nemo maxime deserunt odit ducimus ea, quam eaque laborum dignissimos eveniet laboriosam illo neque nobis quaerat odio. Totam deleniti labore voluptates hic numquam tempora?</p>
+        </div>
+        <div class="items-center hover:shadow-lg hover:shadow-slate-400 duration-300 p-5 rounded-[30px]">
+          <a href="">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path d="M4.5 6.375a4.125 4.125 0 1 1 8.25 0 4.125 4.125 0 0 1-8.25 0ZM14.25 8.625a3.375 3.375 0 1 1 6.75 0 3.375 3.375 0 0 1-6.75 0ZM1.5 19.125a7.125 7.125 0 0 1 14.25 0v.003l-.001.119a.75.75 0 0 1-.363.63 13.067 13.067 0 0 1-6.761 1.873c-2.472 0-4.786-.684-6.76-1.873a.75.75 0 0 1-.364-.63l-.001-.122ZM17.25 19.128l-.001.144a2.25 2.25 0 0 1-.233.96 10.088 10.088 0 0 0 5.06-1.01.75.75 0 0 0 .42-.643 4.875 4.875 0 0 0-6.957-4.611 8.586 8.586 0 0 1 1.71 5.157v.003Z" />
+            </svg>
+          </a>
+          <h3 class="text-3xl font-bold">Team</h3>
+          <p class="text-[15px] text-slate-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab ut blanditiis in pariatur recusandae vero nihil sequi aspernatur, impedit voluptate incidunt perspiciatis ad repudiandae, fugiat officiis accusamus mollitia vel. Ullam repellendus laudantium, nihil sit nam assumenda dignissimos quam quidem quisquam fugiat delectus repudiandae consequatur aliquid dolorum suscipit aspernatur sapiente! Dicta, sapiente! Ullam sed itaque consequatur!</p>
+        </div>
+        <div class="items-center hover:shadow-lg hover:shadow-slate-400 duration-300 p-5 rounded-[30px]">
+          <a href="">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path fill-rule="evenodd" d="M9.315 7.584C12.195 3.883 16.695 1.5 21.75 1.5a.75.75 0 0 1 .75.75c0 5.056-2.383 9.555-6.084 12.436A6.75 6.75 0 0 1 9.75 22.5a.75.75 0 0 1-.75-.75v-4.131A15.838 15.838 0 0 1 6.382 15H2.25a.75.75 0 0 1-.75-.75 6.75 6.75 0 0 1 7.815-6.666ZM15 6.75a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 0 0 0-4.5Z" clip-rule="evenodd" />
+              <path d="M5.26 17.242a.75.75 0 1 0-.897-1.203 5.243 5.243 0 0 0-2.05 5.022.75.75 0 0 0 .625.627 5.243 5.243 0 0 0 5.022-2.051.75.75 0 1 0-1.202-.897 3.744 3.744 0 0 1-3.008 1.51c0-1.23.592-2.323 1.51-3.008Z" />
+            </svg>
+          </a>
+          <h3 class="text-3xl font-bold">Mission</h3>
+          <p class="text-[15px] text-slate-700">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corrupti, tenetur rerum hic reprehenderit voluptas placeat et nostrum magnam obcaecati, sequi cupiditate. Amet corporis illo mollitia magnam iste vel, possimus, illum ea, temporibus facere ipsa magni!</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- {{-- our services --}} -->
+    <div id="service" class="pt-28 pb-20 bg-slate-100">
+      <div class="box">
+        <h1 class="text-center text-4xl font-bold">OUR SERVICES</h1>
+        <hr class="absolute w-16 border-blue-600 border-[2px] mx-auto text-center mt-1 left-1/2 transform -translate-x-1/2 ">
+        <hr class=" w-36 border border-blue-800 mx-auto text-center mt-1 ">
+      </div>
+      <div class="mt-12 grid lg:grid-cols-2  w-[80%] gap-12 mx-auto">
+        <div class="box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+         <div class="box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5 mt-1">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+         <div class="box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5 mt-1">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+         <div class="box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5 mt-1">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+         <div class="box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5 mt-1">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+         <div class=" box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5 mt-1">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+         <div class="box hover:shadow-2xl p-3">
+          <img src="data/back1.webp" alt="" class="w-full h-52 object-cover">
+          <div>
+            <h3 class="text-center text-xl font-semibold text-blue-600">Mining Project Evalution</h3>
+            <ul class="list-disc ml-5 mt-1">
+              <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere suscipit est id qui ipsam ipsum.</li>
+              <li>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ex, at.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- {{-- our experiences --}} -->
+    <div id="experiences" class="">
+      <div class="relative">
+        <div class="box fixed top-0 left-0 w-full h-full -z-10">
+          <img src="data/download.jpeg" alt="" class="w-full h-full object-cover">
+        </div>
+
+        <!-- {{-- transparan bacground --}} -->
+        <div class="box fixed top-0 left-0 w-full h-full -z-10 bg-black opacity-50"></div>
+
+        <div class="box pt-10">
+          <h2 class="text-center text-4xl font-semibold text-white pb-2">OUR EXPERIENCES</h2>
+          <div>
+            <hr class="absolute w-16 border-[2px] mx-auto items-center left-1/2 -translate-x-1/2">
+            <hr class="w-36 mx-auto">
+          </div>
+        </div>
+        
+        <!-- {{-- <div id="tab-button" class="w-[75%] mx-auto grid grid-cols-2 gap-5 pt-10">
+          <button id="tab-1" class="box btn">Underground</button>
+          <button id="tab-2" class="box btn">Open Cut</button>
+        </div> --}} -->
+
+        <!-- {{-- logo PT --}} -->
+        <div id="tab1" class="tab-content pt-10">
+          <div class=" sm:w-full md:w-[75%] mx-auto md:flex items-center mt-14 p-5 border-[2px] border-r-0 border-l-0">
+            <span class="box">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-[120px] h-[120px] mx-auto fill-slate-100 flex items-center justify-center" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                <path d="M10.464 8.746c.227-.18.497-.311.786-.394v2.795a2.252 2.252 0 0 1-.786-.393c-.394-.313-.546-.681-.546-1.004 0-.323.152-.691.546-1.004ZM12.75 15.662v-2.824c.347.085.664.228.921.421.427.32.579.686.579.991 0 .305-.152.671-.579.991a2.534 2.534 0 0 1-.921.42Z" />
+                <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25ZM12.75 6a.75.75 0 0 0-1.5 0v.816a3.836 3.836 0 0 0-1.72.756c-.712.566-1.112 1.35-1.112 2.178 0 .829.4 1.612 1.113 2.178.502.4 1.102.647 1.719.756v2.978a2.536 2.536 0 0 1-.921-.421l-.879-.66a.75.75 0 0 0-.9 1.2l.879.66c.533.4 1.169.645 1.821.75V18a.75.75 0 0 0 1.5 0v-.81a4.124 4.124 0 0 0 1.821-.749c.745-.559 1.179-1.344 1.179-2.191 0-.847-.434-1.632-1.179-2.191a4.122 4.122 0 0 0-1.821-.75V8.354c.29.082.559.213.786.393l.415.33a.75.75 0 0 0 .933-1.175l-.415-.33a3.836 3.836 0 0 0-1.719-.755V6Z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            <div class="ml-5">
+              <h3 class="box text-[20px] text-slate-100 font-semibold">PT. Lorem, ipsum dolor.</h3>
+              <div class="box flex">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="fill-blue-800 w-5">
+                  <path fill-rule="evenodd" d="M12.97 3.97a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 1 1-1.06-1.06l6.22-6.22H3a.75.75 0 0 1 0-1.5h16.19l-6.22-6.22a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
+                </svg>
+                <h4 class="box ml-2 text-slate-200">Lorem ipsum dolor sit amet consectetur.</h4>
+              </div>
+              <ul class="box list-disc ml-16 text-slate-100">
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+              </ul>
+              <div class="flex">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="fill-blue-800 w-5">
+                  <path fill-rule="evenodd" d="M12.97 3.97a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 1 1-1.06-1.06l6.22-6.22H3a.75.75 0 0 1 0-1.5h16.19l-6.22-6.22a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
+                </svg>
+                <h4 class="ml-2 text-slate-100">Lorem ipsum dolor sit amet consectetur adipisicing.</h4>
+              </div>
+            </div>
+
+          </div>
+
+           <div class="sm:w-full md:w-[75%] mx-auto md:flex items-center p-5 border-[2px] border-r-0 border-l-0 border-t-0">
+            <span class="box">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-[120px] h-[120px] mx-auto fill-slate-100 flex items-center justify-center" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                <path d="M10.464 8.746c.227-.18.497-.311.786-.394v2.795a2.252 2.252 0 0 1-.786-.393c-.394-.313-.546-.681-.546-1.004 0-.323.152-.691.546-1.004ZM12.75 15.662v-2.824c.347.085.664.228.921.421.427.32.579.686.579.991 0 .305-.152.671-.579.991a2.534 2.534 0 0 1-.921.42Z" />
+                <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25ZM12.75 6a.75.75 0 0 0-1.5 0v.816a3.836 3.836 0 0 0-1.72.756c-.712.566-1.112 1.35-1.112 2.178 0 .829.4 1.612 1.113 2.178.502.4 1.102.647 1.719.756v2.978a2.536 2.536 0 0 1-.921-.421l-.879-.66a.75.75 0 0 0-.9 1.2l.879.66c.533.4 1.169.645 1.821.75V18a.75.75 0 0 0 1.5 0v-.81a4.124 4.124 0 0 0 1.821-.749c.745-.559 1.179-1.344 1.179-2.191 0-.847-.434-1.632-1.179-2.191a4.122 4.122 0 0 0-1.821-.75V8.354c.29.082.559.213.786.393l.415.33a.75.75 0 0 0 .933-1.175l-.415-.33a3.836 3.836 0 0 0-1.719-.755V6Z" clip-rule="evenodd" />
+              </svg>
+            </span>
+            <div class="ml-5">
+              <h3 class="box text-[20px] text-slate-100 font-semibold">PT. Lorem, ipsum dolor.</h3>
+              <div class="box flex">
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="fill-blue-800 w-5">
+                  <path fill-rule="evenodd" d="M12.97 3.97a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 1 1-1.06-1.06l6.22-6.22H3a.75.75 0 0 1 0-1.5h16.19l-6.22-6.22a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
+                </svg>
+                <h4 class="ml-2 text-slate-200">Lorem ipsum dolor sit amet consectetur.</h4>
+              </div>
+              <ul class="box list-disc ml-16 text-slate-100">
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+                <li>Lorem ipsum dolor sit amet consectetur.</li>
+              </ul>
+              <div class="box flex">
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="fill-blue-800 w-5">
+                  <path fill-rule="evenodd" d="M12.97 3.97a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 1 1-1.06-1.06l6.22-6.22H3a.75.75 0 0 1 0-1.5h16.19l-6.22-6.22a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd" />
+                </svg>
+                <h4 class="ml-2 text-slate-100">Lorem ipsum dolor sit amet consectetur adipisicing.</h4>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div id="tab2" class="tab-content hidden">
+          <div>
+            <h1>hahahahhahha</h1>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+      </div>
+    </div>
+
+
+    <!-- {{-- our team --}} -->
+    <div id="team" class="box">
+      <div class="mt-[100px] bg-slate-100 pb-[100px] pt-[70px]">
+         <div class=""> 
+          <h2 class="text-center text-4xl font-semibold pb-2">OUR TEAM</h2>
+          <div>
+            <hr class="absolute border-black w-16 border-[2px] mx-auto items-center left-1/2 -translate-x-1/2">
+            <hr class="w-36 mx-auto border-black">
+            <p class="text-center text-slate-400 pt-5">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+          </div>
+        </div>
+
+        <div class="w-[80%] mx-auto mt-10 shadow-lg shadow-teal-300 p-[20px] md:flex">
+          <div class="md:w-[25%]">
+            <img src="data/g2.jpg" alt="" class="w-[150px] h-[150px] rounded-[50%] mx-auto">
+            <h3 class="text-center text-[20px] text-red-600">Name</h3>
+            <p class="text-center text-slate-700 text-[14px] mt-[-5px]">Lorem ipsum dolor sit.</p>
+            <p class="text-center text-slate-900 p-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, aliquid harum.</p>
+          </div>
+           <div class="md:w-[75%] border border-slate-400 border-x-0 border-b-0 md:border-y-0 md:border-r-0">
+          <p class="mt-3 md:ml-3">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsum modi veniam officia asperiores ipsam esse sequi rem id, et quia sit totam, ex soluta excepturi beatae nobis, maiores tempore. Inventore magni consequuntur ducimus, non adipisci nisi illo ipsam! Provident vitae animi quia recusandae adipisci doloremque? Enim suscipit aspernatur perferendis amet sed ut, similique nam error cum aliquid, id accusantium. Neque nesciunt mollitia officia numquam quas sunt minus sed, ipsum exercitationem magnam eaque magni maxime ut fuga dolor ad labore culpa. Eos voluptatum laudantium inventore minus veniam blanditiis, omnis necessitatibus suscipit mollitia praesentium aut non repellendus laborum architecto impedit, harum aliquid ducimus ipsum nisi amet enim corporis. Illo tempora asperiores, veniam soluta, optio, voluptate dolorum facilis obcaecati cupiditate nam repellat eaque ipsam accusamus. Quas aliquid perferendis delectus deserunt consectetur aspernatur alias non, quod tenetur dolorum, minus eaque impedit eos aperiam adipisci nihil commodi optio? Perspiciatis ipsam dicta quidem error quia nostrum sunt voluptatem voluptatum, consectetur omnis nisi, similique nesciunt optio repellat nihil? Earum necessitatibus aut cum iure quis, saepe sunt in consequatur odit excepturi! Quibusdam vel corporis at cum ab doloribus! Eligendi nemo, quibusdam sit accusamus amet illo? Expedita, dignissimos. Autem necessitatibus culpa, omnis recusandae in velit distinctio minima laboriosam qui.</p>
+        </div>
+        </div>
+       
+
+      </div>
+    </div>
+
+
+    <!-- {{-- our clients --}} -->
+    <div id="clients" class="box bg-[#17181d] pb-[100px] ">
+      <div>
+         <div class="pt-[70px]"> 
+          <h2 class="text-center text-4xl font-semibold pb-2 text-white">Our Clients</h2>
+          <div>
+            <hr class="absolute border-white w-16 border-[2px] mx-auto items-center left-1/2 -translate-x-1/2">
+            <hr class="w-36 mx-auto border-white">
+          </div>
+        </div>
+        <div class="pt-20">
+          <p class="text-white font-semibold text-center">PT. Lorem, ipsum dolor.</p>
+          <p class="text-white mt-[-3px] text-[14px] text-center">Gold & copper</p>
+          <p class="text-white mt-[-3px] text-[14px] text-center">Papua, Indonesia</p>
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- {{-- Our contact --}}  -->
+    <div id="conntact" class="box bg-slate-100 pb-[100px]">
+      <div>
+         <div class="pt-[70px]"> 
+          <h2 class="text-center text-4xl font-semibold pb-2 text-black">Our Contact</h2>
+          <div>
+            <hr class="absolute border-black w-16 border-[2px] mx-auto items-center left-1/2 -translate-x-1/2">
+            <hr class="w-36 mx-auto border-black">
+          </div>
+          <div class="sm:w-full md:w-[80%] lg:w-[42%] mx-auto pt-5">
+            <p class="text-center">With the commitment of providing you greater flexibility and convenience, if you have a suggestion for improvement, a complaint or compliment, we are providing you ways to contact Geomine.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+
+
+</body>
+
+<!-- {{-- togle navbar --}} -->
+<script>
+    const menu = document.getElementById('menu');
+    const drop = document.getElementById('drop');
+
+    menu.addEventListener("click", () => {
+      drop.classList.toggle('hidden');
+    });
+
+      // Ambil elemen
+  const slidesContainer = document.getElementById("slides")
+  const tombolPrev = document.getElementById("prev")
+  const tombolNext = document.getElementById("next")
+
+  function pindahSlide(arah) {
+    const semuaSlide = slidesContainer.children
+    const slideAktif = slidesContainer.querySelector("[data-active]")
+    let posisiBaru = [...semuaSlide].indexOf(slideAktif) + arah
+
+    // looping
+    if (posisiBaru < 0) posisiBaru = semuaSlide.length - 1
+    if (posisiBaru >= semuaSlide.length) posisiBaru = 0
+
+    // reset semua jadi hidden
+    for (let slide of semuaSlide) {
+      slide.classList.add("hidden")
+      delete slide.dataset.active
+    }
+
+    // tampilkan slide baru
+    semuaSlide[posisiBaru].classList.remove("hidden")
+    semuaSlide[posisiBaru].dataset.active = true
+  }
+
+  tombolPrev.addEventListener("click", () => pindahSlide(-1))
+  tombolNext.addEventListener("click", () => pindahSlide(1))
+
+
+  // tab tab content
+
+  const buttons = document.querySelectorAll('.btn');
+  const contents = document.querySelectorAll('.tab-content');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      // ambil angka dari ID tombol, contoh "1"
+      const tabNumber = button.id.replace("btn", "");
+
+      // buat ID target konten, contoh "tab1"
+      const targetId = "tab" + tabNumber;
+
+      // sembunyikan semua konten
+      contents.forEach(c => c.style.display = "hidden");
+
+      // tampilkan konten yang sesuai
+      const targetContent = document.getElementById(targetId);
+      if (targetContent) {
+        targetContent.style.display = "hidden";
+      }
+    });
+  });
+
+
+
+  // scroll animation
+    
+    // Ambil semua elemen dengan class "box"
+    const boxes = document.querySelectorAll('.box');
+
+    // Atur state awal (sembunyi)
+    boxes.forEach(el => {
+      el.style.opacity = "0";
+      el.style.transform = "translateY(40px)";
+      el.style.transition = "all 0.8s ease";
+    });
+
+    // Observer scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          el.style.opacity = "1";
+          el.style.transform = "translateY(0)";
+          observer.unobserve(el); // sekali saja
+        }
+      });
+    }, { threshold: 0.3 });
+
+    // Daftarkan semua box
+    boxes.forEach(el => observer.observe(el));
+
+    
+  </script>
+
+</html>
